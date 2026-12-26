@@ -1,5 +1,2 @@
-# qichiyuhub-rule
-
-完整镜像：https://github.com/qichiyuhub/rule.git
-
-每日 10:17（UTC+8）由 `.github/workflows/daily-upstream-mirror.yml` 自动同步上游变更；也可在 Actions 页面手动触发。
+本仓库规则只作为视频演示用途，考虑到兼容性，通用性，不能满足所有人的需求，请fork到自己仓库根据自己实际情况进行修改。   
+本仓库所有内容禁止以任何形式转载分享至中国大陆任何平台，否则你承担所有的法律责任。 
